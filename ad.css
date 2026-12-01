@@ -137,7 +137,10 @@ body { background: transparent; overflow: hidden; font-family: "Bricolage", ui-s
   [data-layout="phone"] { grid-template: "copy" auto "pic" 1fr "foot" auto / 100%; }
   [data-layout="phone"] .copy { padding-right: var(--pad); }
   [data-layout="phone"] .pic { margin: 14px var(--pad) 0; border-radius: 14px; }
-  .editor code { font-size: 9.5px; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .editor code { font-size: 11px; line-height: 1.7; white-space: pre-wrap; }
+  [data-layout="code"] { grid-template: "." 1fr "copy" auto "pic" auto "." 1fr "foot" auto / 100%; }
+  [data-layout="code"] .pic { margin-right: var(--pad); border-radius: 8px; }
+  [data-layout="code"] .editor { position: static; }
   [data-layout="stage"] { grid-template: "pic" auto "copy" 1fr "foot" auto / 100%; }
   [data-layout="stage"] .pic, [data-layout="stage"] .pic.contain { margin: var(--pad) var(--pad) 0; border-radius: 8px; }
   [data-layout="stage"] .pic img { position: static; height: auto; aspect-ratio: auto; object-fit: contain; scale: none !important; }

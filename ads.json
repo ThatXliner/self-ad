@@ -420,25 +420,34 @@
    "what": "Apple Silicon temperatures, no sudo",
    "ads": [
     {
-     "layout": "poster",
-     "image": "img/temppromax.webp",
-     "headline": "How hot is your Mac, really?",
-     "cta": "Check the temps",
-     "focus": "50% 25%"
-    },
-    {
-     "layout": "phone",
-     "image": "img/temppromax-phone.webp",
-     "headline": "No sudo. No daemon.",
+     "layout": "code",
+     "code": {
+      "lang": "bash",
+      "file": "terminal",
+      "text": "$ osx-cpu-temp\n0.0°C\n$ temppromax --high\n53.6°C"
+     },
+     "headline": "Other tools say 0°C.",
      "cta": "Download"
     },
     {
-     "layout": "stage",
-     "image": "img/temppromax.webp",
-     "headline": "Reads the PMU sensors directly.",
-     "cta": "Get temppromax",
-     "focus": "50% 18%",
-     "zoom": 2
+     "layout": "code",
+     "code": {
+      "lang": "bash",
+      "file": "terminal",
+      "text": "$ temppromax --high\n53.6°C\n$ temppromax --average\n51.4°C"
+     },
+     "headline": "One command. One number.",
+     "cta": "Get temppromax"
+    },
+    {
+     "layout": "code",
+     "code": {
+      "lang": "bash",
+      "file": "terminal",
+      "text": "$ whoami\nme\n$ temppromax --die --high\n56.0°C\n$ temppromax --die --low\n54.7°C"
+     },
+     "headline": "No sudo. No daemon.",
+     "cta": "Download"
     }
    ]
   },

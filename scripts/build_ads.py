@@ -60,9 +60,26 @@ P("cardcutter","Card Cutter","app","https://cardcutter.vercel.app/","#facc15","#
   poster("cardcutter.webp","Cut cards, not corners.","Open Card Cutter","50% 20%"),
   stage("cardcutter-brag.webp","Debaters: stop fighting Word.","Try it free","40% 60%",1.8)]),
 P("temppromax","temppromax","app","https://bryanhu.com/temppromax/","#fb923c","#0b0b10","Apple Silicon temperatures, no sudo",[
-  poster("temppromax.webp","How hot is your Mac, really?","Check the temps","50% 25%"),
-  phone("temppromax-phone.webp","No sudo. No daemon.","Download"),
-  stage("temppromax.webp","Reads the PMU sensors directly.","Get temppromax","50% 18%",2)]),
+  code("bash","terminal","""
+$ osx-cpu-temp
+0.0°C
+$ temppromax --high
+53.6°C
+""","Other tools say 0°C.","Download"),
+  code("bash","terminal","""
+$ temppromax --high
+53.6°C
+$ temppromax --average
+51.4°C
+""","One command. One number.","Get temppromax"),
+  code("bash","terminal","""
+$ whoami
+me
+$ temppromax --die --high
+56.0°C
+$ temppromax --die --low
+54.7°C
+""","No sudo. No daemon.","Download")]),
 P("fadaig","FADAIG","app","https://github.com/ThatXliner/FADAIG","#22d3ee","#16301a","An Arduino that plays Word Hunt for you",[
   poster("fadaig-photo.webp","It won. I didn't play.","See how","50% 45%"),
   stage("fadaig.webp","A robot for your group chat.","View on GitHub"),

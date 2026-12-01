@@ -10,7 +10,8 @@ for (const [name, grammar] of Object.entries({ python, bash, javascript, lisp })
 }
 
 const params = new URLSearchParams(location.search);
-const kinds = params.get("kind")?.split(",").filter(Boolean);
+// "tech" is shorthand for everything that isn't a game.
+const kinds = params.get("kind")?.split(",").filter(Boolean).flatMap((k) => (k === "tech" ? ["app", "dev"] : [k]));
 const only = params.get("project")?.split(",").filter(Boolean);
 const exclude = params.get("exclude")?.split(",").filter(Boolean) ?? [];
 const rotateSeconds = Math.max(0, Number(params.get("rotate")) || 0);
@@ -63,6 +64,11 @@ function picture({ ad }) {
     const code = el("code", "hljs");
     if (ad.code.lang === "plaintext") code.textContent = ad.code.text;
     else code.innerHTML = hljs.highlight(ad.code.text, { language: ad.code.lang, ignoreIllegals: true }).value;
+    // A skyscraper is too narrow for whole lines, so code wraps there; keep "--flag" from splitting at its hyphens.
+    if (isSkyscraper()) {
+      const walker = document.createTreeWalker(code, NodeFilter.SHOW_TEXT);
+      while (walker.nextNode()) walker.currentNode.nodeValue = walker.currentNode.nodeValue.replaceAll("-", "\u2011");
+    }
     pre.append(code);
     editor.append(el("div", "file", ad.code.file), pre);
     pic.append(editor);
