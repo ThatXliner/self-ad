@@ -7,7 +7,7 @@ A small, tracker-free ad unit that promotes my projects. It holds 30 projects wi
         referrerpolicy="no-referrer" async></script>
 ```
 
-Options are `data-size`, `data-kind` (`game`, `app`, `dev`), `data-project`, `data-rotate` (seconds). The [demo page](https://bryanhu.com/self-ad/) shows every ad and the plain-iframe snippet.
+Options are `data-size`, `data-kind` (`game`, `app`, `dev`), `data-project`, `data-exclude`, `data-rotate` (seconds). The [demo page](https://bryanhu.com/self-ad/) shows every ad and the plain-iframe snippet.
 
 To add or edit ads, change `scripts/build_ads.py` and run `python3 scripts/build_ads.py`; it regenerates `ads.json` and checks every project has three ads with short headlines. Pictures live in `img/`. Fonts (Bricolage Grotesque, JetBrains Mono) and highlight.js are vendored under `fonts/` and `vendor/` so the ad never calls another server.
 

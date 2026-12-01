@@ -3,11 +3,11 @@
 (() => {
   const script = document.currentScript;
   if (!script) return;
-  const { size = "300x250", kind, project, rotate } = script.dataset;
+  const { size = "300x250", kind, project, exclude, rotate } = script.dataset;
   const [width, height] = size.split("x");
 
   const src = new URL("ad.html", script.src);
-  for (const [key, value] of Object.entries({ kind, project, rotate })) {
+  for (const [key, value] of Object.entries({ kind, project, exclude, rotate })) {
     if (value) src.searchParams.set(key, value);
   }
 

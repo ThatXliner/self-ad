@@ -59,6 +59,7 @@
     <tr><td><code>data-size</code></td><td>Any <code>WxH</code>. Below 150px tall it lays out as a banner; 220px wide or less, as a skyscraper. Default <code>300x250</code>.</td></tr>
     <tr><td><code>kind</code></td><td><code>game</code>, <code>app</code>, <code>dev</code>, or a comma list.</td></tr>
     <tr><td><code>project</code></td><td>Only these project ids, comma separated.</td></tr>
+    <tr><td><code>exclude</code></td><td>Never these project ids, comma separated. Use it so a project's own page doesn't advertise itself.</td></tr>
     <tr><td><code>rotate</code></td><td>Move to a new ad every N seconds, never before the current one has played and held for a few seconds. Pauses on hover and in background tabs. Without it, each ad plays its animation up to three times, then rests.</td></tr>
   </table>
   <p>On the iframe these are query parameters (<code>ad.html?kind=game&amp;rotate=30</code>). On the script tag they are <code>data-</code> attributes.</p>

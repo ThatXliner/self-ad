@@ -12,12 +12,14 @@ for (const [name, grammar] of Object.entries({ python, bash, javascript, lisp })
 const params = new URLSearchParams(location.search);
 const kinds = params.get("kind")?.split(",").filter(Boolean);
 const only = params.get("project")?.split(",").filter(Boolean);
+const exclude = params.get("exclude")?.split(",").filter(Boolean) ?? [];
 const rotateSeconds = Math.max(0, Number(params.get("rotate")) || 0);
 
 const { by, projects } = await (await fetch("ads.json")).json();
 const pool = projects
   .filter((p) => !kinds || kinds.includes(p.kind))
   .filter((p) => !only || only.includes(p.id))
+  .filter((p) => !exclude.includes(p.id))
   .flatMap((project) => project.ads.map((ad, i) => ({ project, ad, key: `${project.id}/${i}` })))
   .filter((entry) => !params.has("ad") || entry.key === params.get("ad"))
   .filter((entry, _, all) => !isSkyscraper() || entry.ad.layout !== "stage" || all.every((e) => e.ad.layout === "stage"));
