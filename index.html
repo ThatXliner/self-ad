@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>self-ad</title>
+<meta name="description" content="A tiny, tracker-free ad unit that promotes Bryan Hu's projects.">
+<style>
+  :root { --bg: #fafafa; --ink: #111; --muted: #666; --line: #e5e5e5; --code: #f0f0f2; color-scheme: light; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0b0b0e; --ink: #eee; --muted: #999; --line: #26262c; --code: #17171c; color-scheme: dark; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 ui-sans-serif, system-ui, -apple-system, sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 48px 16px 96px; }
+  h1 { font-size: 40px; letter-spacing: -0.03em; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 56px 0 12px; }
+  p { max-width: 62ch; color: var(--muted); }
+  code, pre { font: 13px/1.5 ui-monospace, Menlo, monospace; }
+  pre { background: var(--code); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; overflow-x: auto; }
+  table { border-collapse: collapse; font-size: 14px; }
+  td { border-top: 1px solid var(--line); padding: 8px 16px 8px 0; vertical-align: top; }
+  .row { display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start; }
+  .row figure { margin: 0; }
+  figcaption { font: 12px ui-monospace, Menlo, monospace; color: var(--muted); margin-top: 6px; }
+  iframe { border: 0; max-width: 100%; display: block; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
+  .grid iframe { width: 100%; height: 250px; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>self-ad</h1>
+  <p>A small ad unit for <a href="https://bryanhu.com/thelist">my projects</a>. It holds 30 projects with three ads each, built from real screenshots and real code. Each load picks one, and it animates in when it scrolls into view: the headline first, then the product, then the button. With reduced motion it shows the finished frame. It sets no cookies, uses no storage, runs no analytics and makes no third-party requests. The host page's URL is never sent.</p>
+
+  <h2>Live</h2>
+  <div class="row">
+    <figure><iframe src="ad.html?rotate=8" width="300" height="250" title="Ad"></iframe><figcaption>300×250, rotates every 8s</figcaption></figure>
+    <figure><iframe src="ad.html?kind=dev" width="250" height="250" title="Ad"></iframe><figcaption>250×250, kind=dev</figcaption></figure>
+    <figure><iframe src="ad.html?kind=game" width="336" height="280" title="Ad"></iframe><figcaption>336×280, kind=game</figcaption></figure>
+  </div>
+  <div class="row" style="margin-top:20px">
+    <figure><iframe src="ad.html?rotate=8" width="728" height="90" title="Ad"></iframe><figcaption>728×90</figcaption></figure>
+    <figure><iframe src="ad.html" width="468" height="60" title="Ad"></iframe><figcaption>468×60</figcaption></figure>
+    <figure><iframe src="ad.html" width="160" height="600" title="Ad"></iframe><figcaption>160×600</figcaption></figure>
+    <figure><iframe src="ad.html" width="320" height="100" title="Ad"></iframe><figcaption>320×100</figcaption></figure>
+  </div>
+
+  <h2>Embed</h2>
+  <p>Paste a script tag. It replaces itself with a sandboxed iframe.</p>
+  <pre>&lt;script src="https://thatxliner.github.io/self-ad/embed.js" data-size="300x250"
+        referrerpolicy="no-referrer" async&gt;&lt;/script&gt;</pre>
+  <p>Or skip JavaScript on your page and use the iframe directly.</p>
+  <pre>&lt;iframe src="https://thatxliner.github.io/self-ad/ad.html" width="300" height="250"
+        style="border:0" loading="lazy" referrerpolicy="no-referrer"
+        title="Ad: a project by Bryan Hu"&gt;&lt;/iframe&gt;</pre>
+  <table>
+    <tr><td><code>data-size</code></td><td>Any <code>WxH</code>. Below 150px tall it lays out as a banner; 220px wide or less, as a skyscraper. Default <code>300x250</code>.</td></tr>
+    <tr><td><code>kind</code></td><td><code>game</code>, <code>app</code>, <code>dev</code>, or a comma list.</td></tr>
+    <tr><td><code>project</code></td><td>Only these project ids, comma separated.</td></tr>
+    <tr><td><code>rotate</code></td><td>Move to a new ad every N seconds, never before the current one has played and held for a few seconds. Pauses on hover and in background tabs. Without it, each ad plays its animation up to three times, then rests.</td></tr>
+  </table>
+  <p>On the iframe these are query parameters (<code>ad.html?kind=game&amp;rotate=30</code>). On the script tag they are <code>data-</code> attributes.</p>
+
+  <h2>Every ad</h2>
+  <div class="grid" id="all"></div>
+</main>
+<script>
+  fetch("ads.json").then((r) => r.json()).then(({ projects }) => {
+    const grid = document.getElementById("all");
+    for (const p of projects) p.ads.forEach((ad, i) => {
+      const f = document.createElement("iframe");
+      f.src = `ad.html?ad=${encodeURIComponent(`${p.id}/${i}`)}`;
+      f.loading = "lazy";
+      f.title = `${p.name}, ${ad.style}`;
+      grid.append(f);
+    });
+  });
+</script>
+</body>
+</html>

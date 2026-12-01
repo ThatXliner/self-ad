@@ -1,0 +1,1011 @@
+{
+ "by": "Bryan Hu",
+ "projects": [
+  {
+   "id": "youremagic",
+   "name": "yourEmagic",
+   "kind": "game",
+   "url": "https://youremagic.bryanhu.com/",
+   "accent": "#c084fc",
+   "ground": "#140d1f",
+   "what": "A card battler you write yourself",
+   "ads": [
+    {
+     "layout": "poster",
+     "image": "img/youremagic.webp",
+     "headline": "Type a spell. Play it.",
+     "cta": "Play free",
+     "focus": "50% 30%"
+    },
+    {
+     "layout": "phone",
+     "image": "img/youremagic-phone.webp",
+     "headline": "Your words become cards.",
+     "cta": "Deal me in"
+    },
+    {
+     "layout": "stage",
+     "image": "img/youremagic.webp",
+     "headline": "Invent a dragon. Bet on it.",
+     "cta": "Play free",
+     "focus": "50% 22%",
+     "zoom": 1.5
+    }
+   ]
+  },
+  {
+   "id": "jets",
+   "name": "JETS.IO",
+   "kind": "game",
+   "url": "https://jets.bryanhu.com/",
+   "accent": "#facc15",
+   "ground": "#1f6fd1",
+   "what": "Pixel-art dogfights, one shared sky",
+   "ads": [
+    {
+     "layout": "poster",
+     "image": "img/jets.webp",
+     "headline": "One sky. Everyone's in it.",
+     "cta": "Take off",
+     "focus": "50% 40%"
+    },
+    {
+     "layout": "phone",
+     "image": "img/jets-phone.webp",
+     "headline": "Pick a jet. Find a fight.",
+     "cta": "Fly now"
+    },
+    {
+     "layout": "stage",
+     "image": "img/jets.webp",
+     "headline": "Pull the Cobra. They overshoot.",
+     "cta": "Play JETS.IO",
+     "focus": "50% 60%",
+     "zoom": 1.8
+    }
+   ]
+  },
+  {
+   "id": "inkbout",
+   "name": "INKBOUT",
+   "kind": "game",
+   "url": "https://inkbout.bryanhu.com/",
+   "accent": "#e11d48",
+   "ground": "#efe9e1",
+   "what": "A four-player stick-figure brawler",
+   "ads": [
+    {
+     "layout": "poster",
+     "image": "img/inkbout.webp",
+     "headline": "Stick figures. Real hits.",
+     "cta": "Fight",
+     "focus": "50% 35%"
+    },
+    {
+     "layout": "phone",
+     "image": "img/inkbout-phone.webp",
+     "headline": "Four players. One ledge.",
+     "cta": "Play INKBOUT"
+    },
+    {
+     "layout": "stage",
+     "image": "img/inkbout.webp",
+     "headline": "Bring friends or fight bots.",
+     "cta": "Play free",
+     "focus": "50% 30%",
+     "zoom": 1.6
+    }
+   ]
+  },
+  {
+   "id": "zenkoverse",
+   "name": "Zenkoverse: Pact",
+   "kind": "game",
+   "url": "https://zenkoverse.bryanhu.com/",
+   "accent": "#f59e0b",
+   "ground": "#1a120c",
+   "what": "A manga dojo where power has a price",
+   "ads": [
+    {
+     "layout": "poster",
+     "image": "img/zenkoverse.webp",
+     "headline": "A dojo at dusk.",
+     "cta": "Enter the dojo",
+     "focus": "60% 50%"
+    },
+    {
+     "layout": "phone",
+     "image": "img/zenkoverse-phone.webp",
+     "headline": "Give up power. Get stronger.",
+     "cta": "Play"
+    },
+    {
+     "layout": "stage",
+     "image": "img/zenkoverse.webp",
+     "headline": "Every Pact costs something.",
+     "cta": "Seal a Pact",
+     "focus": "10% 15%",
+     "zoom": 2.2
+    }
+   ]
+  },
+  {
+   "id": "lights-out",
+   "name": "Lights Out",
+   "kind": "game",
+   "url": "https://lights-out.bryanhu.com/",
+   "accent": "#facc15",
+   "ground": "#000000",
+   "what": "A game you play with your ears",
+   "ads": [
+    {
+     "layout": "poster",
+     "image": "img/lights-out-wide.webp",
+     "headline": "The screen stays black.",
+     "cta": "Put on headphones",
+     "focus": "20% 30%"
+    },
+    {
+     "layout": "phone",
+     "image": "img/lights-out-phone.webp",
+     "headline": "Find the door by echo.",
+     "cta": "Play Lights Out"
+    },
+    {
+     "layout": "stage",
+     "image": "img/lights-out-wide.webp",
+     "headline": "Headphones required.",
+     "cta": "Turn off the lights",
+     "focus": "15% 40%",
+     "zoom": 2
+    }
+   ]
+  },
+  {
+   "id": "grindion",
+   "name": "Grindion",
+   "kind": "game",
+   "url": "https://grindion.bryanhu.com/",
+   "accent": "#a3e635",
+   "ground": "#120a26",
+   "what": "A chain brawler on a shared board",
+   "ads": [
+    {
+     "layout": "poster",
+     "image": "img/grindion-banner.webp",
+     "headline": "Greed is a route.",
+     "cta": "Play the beta",
+     "focus": "50% 50%"
+    },
+    {
+     "layout": "phone",
+     "image": "img/grindion-phone.webp",
+     "headline": "Chain monsters. Cash out.",
+     "cta": "Play the beta"
+    },
+    {
+     "layout": "stage",
+     "image": "img/grindion.webp",
+     "headline": "Spend it all getting out.",
+     "cta": "Try Grindion"
+    }
+   ]
+  },
+  {
+   "id": "sweepr",
+   "name": "sweepr",
+   "kind": "game",
+   "url": "https://sweepr.bryanhu.com/",
+   "accent": "#2563eb",
+   "ground": "#f4f4f2",
+   "what": "Minesweeper, with battle royale",
+   "ads": [
+    {
+     "layout": "stage",
+     "image": "img/sweepr-brag.webp",
+     "headline": "Minesweeper, now with PvP.",
+     "cta": "Sweep"
+    },
+    {
+     "layout": "phone",
+     "image": "img/sweepr-phone.webp",
+     "headline": "Classic. Tactical. Blitz.",
+     "cta": "Play sweepr"
+    },
+    {
+     "layout": "poster",
+     "image": "img/sweepr.webp",
+     "headline": "Battle royale, but mines.",
+     "cta": "Play free",
+     "focus": "50% 30%"
+    }
+   ]
+  },
+  {
+   "id": "chess2",
+   "name": "Chess 2",
+   "kind": "game",
+   "url": "https://thatxliner.github.io/chess2/",
+   "accent": "#b45309",
+   "ground": "#f1e4cc",
+   "what": "Chess with a twist",
+   "ads": [
+    {
+     "layout": "stage",
+     "image": "img/chess2-fig1.webp",
+     "headline": "You know chess. Not this.",
+     "cta": "Make a move",
+     "focus": "50% 40%"
+    },
+    {
+     "layout": "poster",
+     "image": "img/chess2.webp",
+     "headline": "A twist on an old game.",
+     "cta": "Play Chess 2",
+     "focus": "50% 40%"
+    },
+    {
+     "layout": "stage",
+     "image": "img/chess2-fig2.webp",
+     "headline": "Your openings won't help.",
+     "cta": "Find out",
+     "focus": "40% 30%"
+    }
+   ]
+  },
+  {
+   "id": "coredumped",
+   "name": "coredumped",
+   "kind": "game",
+   "url": "https://bryanhu.com/coredumped/",
+   "accent": "#22c55e",
+   "ground": "#050505",
+   "what": "A roguelike in a real terminal",
+   "ads": [
+    {
+     "layout": "stage",
+     "image": "img/coredumped-logo.webp",
+     "headline": "Segfault into the dungeon.",
+     "cta": "Descend",
+     "fit": "contain"
+    },
+    {
+     "layout": "poster",
+     "image": "img/coredumped.webp",
+     "headline": "A roguelike in a real terminal.",
+     "cta": "Play",
+     "focus": "30% 40%"
+    },
+    {
+     "layout": "stage",
+     "image": "img/coredumped.webp",
+     "headline": "Script the dungeon in Lisp.",
+     "cta": "Play coredumped",
+     "focus": "20% 30%",
+     "zoom": 2
+    }
+   ]
+  },
+  {
+   "id": "nerdlens",
+   "name": "NerdLens",
+   "kind": "app",
+   "url": "https://bryanhu.com/NerdLens/",
+   "accent": "#ff6a3d",
+   "ground": "#120d1c",
+   "what": "Your iPhone as a wired Mac display",
+   "ads": [
+    {
+     "layout": "stage",
+     "image": "img/nerdlens-wide.webp",
+     "headline": "A Mac display made of cardboard.",
+     "cta": "See how"
+    },
+    {
+     "layout": "phone",
+     "image": "img/nerdlens-phone.webp",
+     "headline": "No headset. No cloud.",
+     "cta": "Get NerdLens"
+    },
+    {
+     "layout": "stage",
+     "image": "img/nerdlens-wide.webp",
+     "headline": "Your desktop, escaped.",
+     "cta": "Learn more",
+     "focus": "82% 50%",
+     "zoom": 1.45
+    }
+   ]
+  },
+  {
+   "id": "hologram",
+   "name": "Hologram",
+   "kind": "app",
+   "url": "https://bryanhu.com/hologram/",
+   "accent": "#4ade80",
+   "ground": "#07120c",
+   "what": "Photo culling for macOS, no cloud",
+   "ads": [
+    {
+     "layout": "stage",
+     "image": "img/hologram-library.webp",
+     "headline": "Cull a shoot. Keep your files.",
+     "cta": "Get Hologram"
+    },
+    {
+     "layout": "poster",
+     "image": "img/hologram-loupe.webp",
+     "headline": "Thousands of frames. A few keys.",
+     "cta": "Try Hologram",
+     "focus": "45% 40%"
+    },
+    {
+     "layout": "phone",
+     "image": "img/hologram-phone.webp",
+     "headline": "RAW+JPEG, kept together.",
+     "cta": "Download"
+    }
+   ]
+  },
+  {
+   "id": "easyvpn",
+   "name": "easyVPN",
+   "kind": "app",
+   "url": "https://bryanhu.com/easyVPN/",
+   "accent": "#ec5b36",
+   "ground": "#f3eee4",
+   "what": "A private gateway on a Mac you own",
+   "ads": [
+    {
+     "layout": "stage",
+     "image": "img/easyvpn-og.webp",
+     "headline": "Set up once. Share one link.",
+     "cta": "Get easyVPN"
+    },
+    {
+     "layout": "phone",
+     "image": "img/easyvpn-phone.webp",
+     "headline": "Your Mac, their way out.",
+     "cta": "Set it up"
+    },
+    {
+     "layout": "stage",
+     "image": "img/easyvpn-og.webp",
+     "headline": "The open internet, from home.",
+     "cta": "Learn more",
+     "focus": "96% 50%",
+     "zoom": 2.2
+    }
+   ]
+  },
+  {
+   "id": "cardcutter",
+   "name": "Card Cutter",
+   "kind": "app",
+   "url": "https://cardcutter.vercel.app/",
+   "accent": "#facc15",
+   "ground": "#0f3b3a",
+   "what": "Debate evidence, formatted for you",
+   "ads": [
+    {
+     "layout": "stage",
+     "image": "img/cardcutter-brag.webp",
+     "headline": "One click. Citation done.",
+     "cta": "Try Card Cutter"
+    },
+    {
+     "layout": "poster",
+     "image": "img/cardcutter.webp",
+     "headline": "Cut cards, not corners.",
+     "cta": "Open Card Cutter",
+     "focus": "50% 20%"
+    },
+    {
+     "layout": "stage",
+     "image": "img/cardcutter-brag.webp",
+     "headline": "Debaters: stop fighting Word.",
+     "cta": "Try it free",
+     "focus": "40% 60%",
+     "zoom": 1.8
+    }
+   ]
+  },
+  {
+   "id": "temppromax",
+   "name": "temppromax",
+   "kind": "app",
+   "url": "https://bryanhu.com/temppromax/",
+   "accent": "#fb923c",
+   "ground": "#0b0b10",
+   "what": "Apple Silicon temperatures, no sudo",
+   "ads": [
+    {
+     "layout": "poster",
+     "image": "img/temppromax.webp",
+     "headline": "How hot is your Mac, really?",
+     "cta": "Check the temps",
+     "focus": "50% 25%"
+    },
+    {
+     "layout": "phone",
+     "image": "img/temppromax-phone.webp",
+     "headline": "No sudo. No daemon.",
+     "cta": "Download"
+    },
+    {
+     "layout": "stage",
+     "image": "img/temppromax.webp",
+     "headline": "Reads the PMU sensors directly.",
+     "cta": "Get temppromax",
+     "focus": "50% 18%",
+     "zoom": 2
+    }
+   ]
+  },
+  {
+   "id": "fadaig",
+   "name": "FADAIG",
+   "kind": "app",
+   "url": "https://github.com/ThatXliner/FADAIG",
+   "accent": "#22d3ee",
+   "ground": "#16301a",
+   "what": "An Arduino that plays Word Hunt for you",
+   "ads": [
+    {
+     "layout": "poster",
+     "image": "img/fadaig-photo.webp",
+     "headline": "It won. I didn't play.",
+     "cta": "See how",
+     "focus": "50% 45%"
+    },
+    {
+     "layout": "stage",
+     "image": "img/fadaig.webp",
+     "headline": "A robot for your group chat.",
+     "cta": "View on GitHub"
+    },
+    {
+     "layout": "stage",
+     "image": "img/fadaig-photo.webp",
+     "headline": "144,600 points. Zero effort.",
+     "cta": "See the code",
+     "focus": "22% 15%",
+     "zoom": 2.4
+    }
+   ]
+  },
+  {
+   "id": "videographer",
+   "name": "VideoGrapher",
+   "kind": "app",
+   "url": "https://github.com/ThatXliner/videographer",
+   "accent": "#58e6d9",
+   "ground": "#0a0e1c",
+   "what": "Object tracking for physics labs",
+   "ads": [
+    {
+     "layout": "stage",
+     "image": "img/videographer-banner.webp",
+     "headline": "Turn motion into measurement.",
+     "cta": "View on GitHub"
+    },
+    {
+     "layout": "poster",
+     "image": "img/videographer-banner.webp",
+     "headline": "Film it. Track it. Export it.",
+     "cta": "See the code",
+     "focus": "78% 50%"
+    },
+    {
+     "layout": "stage",
+     "image": "img/videographer-banner.webp",
+     "headline": "Calibrated positions, not guesses.",
+     "cta": "Get it",
+     "focus": "75% 55%",
+     "zoom": 2
+    }
+   ]
+  },
+  {
+   "id": "chinese-font",
+   "name": "Literal Chinese Font",
+   "kind": "app",
+   "url": "https://bryanhu.com/chinese-font/",
+   "accent": "#fde047",
+   "ground": "#5a52e0",
+   "what": "A font that translates Chinese as you read",
+   "ads": [
+    {
+     "layout": "stage",
+     "image": "img/chinese-font-brag.webp",
+     "headline": "Read Chinese you can't read.",
+     "cta": "Try the font"
+    },
+    {
+     "layout": "phone",
+     "image": "img/chinese-font-phone.webp",
+     "headline": "火山 becomes volcano.",
+     "cta": "See it"
+    },
+    {
+     "layout": "stage",
+     "image": "img/chinese-font-brag.webp",
+     "headline": "Same text. Different font.",
+     "cta": "Download",
+     "focus": "50% 50%",
+     "zoom": 1.7
+    }
+   ]
+  },
+  {
+   "id": "wuzursched",
+   "name": "wuzursched",
+   "kind": "app",
+   "url": "https://wuzursched.vercel.app",
+   "accent": "#e879f9",
+   "ground": "#1d2a22",
+   "what": "Group scheduling with no accounts",
+   "ads": [
+    {
+     "layout": "stage",
+     "image": "img/wuzursched-dark.webp",
+     "headline": "Find a time. Skip the chat.",
+     "cta": "Make a room"
+    },
+    {
+     "layout": "stage",
+     "image": "img/wuzursched-light.webp",
+     "headline": "Drop in your times. Done.",
+     "cta": "Try wuzursched"
+    },
+    {
+     "layout": "phone",
+     "image": "img/wuzursched-phone.webp",
+     "headline": "No accounts. Just overlap.",
+     "cta": "Schedule"
+    }
+   ]
+  },
+  {
+   "id": "ljv",
+   "name": "ljv",
+   "kind": "app",
+   "url": "https://thatxliner.github.io/ljv/",
+   "accent": "#facc15",
+   "ground": "#050505",
+   "what": "Music drawn as Lissajous curves",
+   "ads": [
+    {
+     "layout": "poster",
+     "image": "img/ljv-sphere.webp",
+     "headline": "See what your song looks like.",
+     "cta": "Drop a song",
+     "focus": "65% 50%"
+    },
+    {
+     "layout": "stage",
+     "image": "img/ljv-sphere.webp",
+     "headline": "Sound, as geometry.",
+     "cta": "Open ljv",
+     "focus": "70% 50%",
+     "zoom": 1.8
+    },
+    {
+     "layout": "stage",
+     "image": "img/ljv.webp",
+     "headline": "Left is x. Right is y.",
+     "cta": "Try it"
+    }
+   ]
+  },
+  {
+   "id": "qbot",
+   "name": "qbot",
+   "kind": "app",
+   "url": "https://github.com/ThatXliner/qbot",
+   "accent": "#5865f2",
+   "ground": "#1e1f22",
+   "what": "Quiz bowl practice inside Discord",
+   "ads": [
+    {
+     "layout": "stage",
+     "image": "img/qbot-brag.webp",
+     "headline": "Buzz in from Discord.",
+     "cta": "Add qbot"
+    },
+    {
+     "layout": "poster",
+     "image": "img/qbot-brag.webp",
+     "headline": "Quiz bowl, no proctor.",
+     "cta": "Get qbot",
+     "focus": "50% 60%"
+    },
+    {
+     "layout": "stage",
+     "image": "img/qbot-brag.webp",
+     "headline": "Buzzers, scoring, questions.",
+     "cta": "Practice now",
+     "focus": "50% 55%",
+     "zoom": 1.7
+    }
+   ]
+  },
+  {
+   "id": "rust-but-lisp",
+   "name": "rust-but-lisp",
+   "kind": "dev",
+   "url": "https://github.com/ThatXliner/rust-but-lisp",
+   "accent": "#f2a65a",
+   "ground": "#0d0d0f",
+   "what": "Rust, written in S-expressions",
+   "ads": [
+    {
+     "layout": "stage",
+     "image": "img/rust-but-lisp-brag.webp",
+     "headline": "Rust, in S-expressions.",
+     "cta": "Star it"
+    },
+    {
+     "layout": "code",
+     "code": {
+      "lang": "lisp",
+      "file": "point.lisp",
+      "text": "(struct Point\n  (x f64)\n  (y f64))\n\n(fn main () ()\n  (let p1 (raw_new Point (x 0.0) (y 0.0)))\n  (let p2 (raw_new Point (x 3.0) (y 4.0)))\n  (println! \"Distance: {}\" (. p1 distance (& p2))))"
+     },
+     "headline": "It compiles to real Rust.",
+     "cta": "See it on GitHub"
+    },
+    {
+     "layout": "code",
+     "code": {
+      "lang": "lisp",
+      "file": "macros.lisp",
+      "text": "(defmacro double (x)\n  (quasiquote (+ (unquote x) (unquote x))))\n\n;; (double 21) → (+ 21 21) → 21 + 21\n\n(fn main () ()\n  (let x 21)\n  (println! \"Double: {}\" (double x)))"
+     },
+     "headline": "Yes, it has macros.",
+     "cta": "Why though"
+    }
+   ]
+  },
+  {
+   "id": "aioudp",
+   "name": "aioudp",
+   "kind": "dev",
+   "url": "https://github.com/ThatXliner/aioudp",
+   "accent": "#ef4444",
+   "ground": "#ffffff",
+   "what": "Async UDP for Python",
+   "ads": [
+    {
+     "layout": "code",
+     "code": {
+      "lang": "python",
+      "file": "client.py",
+      "text": "import aioudp\n\nasync def main():\n    async with aioudp.connect(\"localhost\", 9999) as connection:\n        await connection.send(b\"Hello world!\")\n        assert await connection.recv() == b\"Hello world!\""
+     },
+     "headline": "UDP that reads like websockets.",
+     "cta": "Get aioudp"
+    },
+    {
+     "layout": "code",
+     "code": {
+      "lang": "python",
+      "file": "server.py",
+      "text": "async def handler(connection):\n    async for message in connection:\n        await connection.send(message)\n\nasync with aioudp.serve(\"localhost\", 9999, handler):\n    await stop  # Serve forever"
+     },
+     "headline": "An echo server, six lines.",
+     "cta": "Read the docs"
+    },
+    {
+     "layout": "stage",
+     "image": "img/aioudp-banner.webp",
+     "headline": "async/await for UDP.",
+     "cta": "pip install aioudp",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "id": "unmarkd",
+   "name": "unmarkd",
+   "kind": "dev",
+   "url": "https://github.com/ThatXliner/unmarkd",
+   "accent": "#0ea5e9",
+   "ground": "#ffffff",
+   "what": "An HTML-to-Markdown converter",
+   "ads": [
+    {
+     "layout": "code",
+     "code": {
+      "lang": "python",
+      "file": "example.py",
+      "text": "import unmarkd\nprint(unmarkd.unmark(\"<b>I <i>love</i> markdown!</b>\"))\n# Output: **I *love* markdown!**"
+     },
+     "headline": "HTML in. Markdown out.",
+     "cta": "Get unmarkd"
+    },
+    {
+     "layout": "stage",
+     "image": "img/unmarkd-banner.svg",
+     "headline": "Markdown, reversed.",
+     "cta": "pip install unmarkd",
+     "fit": "contain"
+    },
+    {
+     "layout": "stage",
+     "image": "img/unmarkd-correct.webp",
+     "headline": "~1,000 downloads a month.",
+     "cta": "View on GitHub"
+    }
+   ]
+  },
+  {
+   "id": "idae",
+   "name": "idae",
+   "kind": "dev",
+   "url": "https://github.com/ThatXliner/idae",
+   "accent": "#f5b301",
+   "ground": "#ffffff",
+   "what": "Run PEP 723 scripts with inline deps",
+   "ads": [
+    {
+     "layout": "code",
+     "code": {
+      "lang": "python",
+      "file": "example.py",
+      "text": "#!/usr/bin/env idae\n# /// script\n# requires-python = \">=3.11\"\n# dependencies = [\"requests<3\", \"rich\"]\n# ///\n\nimport requests\nfrom rich.pretty import pprint"
+     },
+     "headline": "Scripts that bring their own deps.",
+     "cta": "Get idae"
+    },
+    {
+     "layout": "stage",
+     "image": "img/idae-banner.svg",
+     "headline": "One file. Zero setup.",
+     "cta": "pip install idae",
+     "fit": "contain"
+    },
+    {
+     "layout": "code",
+     "code": {
+      "lang": "bash",
+      "file": "terminal",
+      "text": "$ pip install idae\n$ idae example.py"
+     },
+     "headline": "No venv to babysit.",
+     "cta": "View on GitHub"
+    }
+   ]
+  },
+  {
+   "id": "git-worm",
+   "name": "git-worm",
+   "kind": "dev",
+   "url": "https://github.com/ThatXliner/git-worm",
+   "accent": "#34d399",
+   "ground": "#ffffff",
+   "what": "A git worktree manager",
+   "ads": [
+    {
+     "layout": "stage",
+     "image": "img/git-worm-help.webp",
+     "headline": "Worktrees without path math.",
+     "cta": "Get git-worm",
+     "focus": "30% 30%"
+    },
+    {
+     "layout": "code",
+     "code": {
+      "lang": "bash",
+      "file": "terminal",
+      "text": "# Create a new worktree (copies .env, .venv, etc.)\ngit worm new feat-login\n\ngit worm list\ngit worm switch feat-login\ngit worm rm feat-login"
+     },
+     "headline": "Copies your .env for you.",
+     "cta": "pip install git-worm"
+    },
+    {
+     "layout": "stage",
+     "image": "img/git-worm-banner.svg",
+     "headline": "A better worktree manager.",
+     "cta": "Try it",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "id": "xclif",
+   "name": "xclif",
+   "kind": "dev",
+   "url": "https://github.com/ThatXliner/xclif",
+   "accent": "#2dd4bf",
+   "ground": "#ffffff",
+   "what": "File-based routing for Python CLIs",
+   "ads": [
+    {
+     "layout": "code",
+     "code": {
+      "lang": "plaintext",
+      "file": "myapp/",
+      "text": "routes/\n├── __init__.py       →  myapp\n├── greet.py          →  myapp greet\n└── server/\n    ├── start.py      →  myapp server start\n    └── stop.py       →  myapp server stop"
+     },
+     "headline": "Your folders are your CLI.",
+     "cta": "Get xclif"
+    },
+    {
+     "layout": "code",
+     "code": {
+      "lang": "python",
+      "file": "routes/greet.py",
+      "text": "from xclif import command\n\n@command()\ndef _(name: str, template: str = \"Hello, {}!\") -> None:\n    \"\"\"Greet someone by name.\"\"\"\n    print(template.format(name))"
+     },
+     "headline": "One file per command.",
+     "cta": "pip install xclif"
+    },
+    {
+     "layout": "stage",
+     "image": "img/xclif-banner.svg",
+     "headline": "Routing, but for CLIs.",
+     "cta": "View on GitHub",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "id": "patchwork-cli",
+   "name": "patchwork",
+   "kind": "dev",
+   "url": "https://github.com/ThatXliner/patchwork-cli",
+   "accent": "#f97316",
+   "ground": "#f4efe4",
+   "what": "AST-native refactoring for agents",
+   "ads": [
+    {
+     "layout": "stage",
+     "image": "img/patchwork-brag.webp",
+     "headline": "Match code by structure.",
+     "cta": "Get patchwork"
+    },
+    {
+     "layout": "code",
+     "code": {
+      "lang": "bash",
+      "file": "terminal",
+      "text": "# Rename a method across files without false positives\npatchwork replace -i -p 'getOldData($a)' -r 'getData($a)' src/**/*.java\n\n# Match by structure, not regex\npatchwork find -p 'return null;' src/"
+     },
+     "headline": "Refactors without regex.",
+     "cta": "cargo install patchwork-cli"
+    },
+    {
+     "layout": "code",
+     "code": {
+      "lang": "bash",
+      "file": "terminal",
+      "text": "# Reorder arguments in every two-argument call\npatchwork replace -i -p '$f($a, $b)' -r '$f($b, $a)' src/*.py"
+     },
+     "headline": "Built for agents to drive.",
+     "cta": "View on GitHub"
+    }
+   ]
+  },
+  {
+   "id": "gah",
+   "name": "gah",
+   "kind": "dev",
+   "url": "https://github.com/ThatXliner/gah",
+   "accent": "#3fb950",
+   "ground": "#0d1117",
+   "what": "Non-interactive hunk staging",
+   "ads": [
+    {
+     "layout": "stage",
+     "image": "img/gah-wordmark.svg",
+     "headline": "git add -p, for agents.",
+     "cta": "cargo install gah",
+     "fit": "contain"
+    },
+    {
+     "layout": "code",
+     "code": {
+      "lang": "bash",
+      "file": "terminal",
+      "text": "# Show hunks with indices\ngah preview src/main.rs\n\ngah add src/main.rs --hunks 1,3,5"
+     },
+     "headline": "Stage hunks 1, 3 and 5. Done.",
+     "cta": "Get gah"
+    },
+    {
+     "layout": "code",
+     "code": {
+      "lang": "bash",
+      "file": "terminal",
+      "text": "gah add src/main.rs --anchor Apparent\ngah add src/main.rs --grep \"TODO\""
+     },
+     "headline": "Stage by anchor or by grep.",
+     "cta": "View on GitHub"
+    }
+   ]
+  },
+  {
+   "id": "ztractor",
+   "name": "ztractor",
+   "kind": "dev",
+   "url": "https://github.com/ThatXliner/ztractor",
+   "accent": "#a78bfa",
+   "ground": "#0e0b16",
+   "what": "Zotero's translators, outside Zotero",
+   "ads": [
+    {
+     "layout": "code",
+     "code": {
+      "lang": "javascript",
+      "file": "index.js",
+      "text": "import { extractMetadata } from 'ztractor';\n\nconst result = await extractMetadata({\n  url: 'https://example.org/article',\n  html,\n  network: 'deny',\n});\nconsole.log(result.items);"
+     },
+     "headline": "Any page in. A citation out.",
+     "cta": "Get ztractor"
+    },
+    {
+     "layout": "code",
+     "code": {
+      "lang": "bash",
+      "file": "terminal",
+      "text": "npm install ztractor"
+     },
+     "headline": "Zotero's scrapers, anywhere.",
+     "cta": "npm i ztractor"
+    },
+    {
+     "layout": "code",
+     "code": {
+      "lang": "javascript",
+      "file": "index.js",
+      "text": "if (result.success) {\n  console.log(result.items);\n} else {\n  console.error(result.diagnostics);\n}"
+     },
+     "headline": "Citations from any URL.",
+     "cta": "View on GitHub"
+    }
+   ]
+  },
+  {
+   "id": "claude-plugins",
+   "name": "claude-plugins",
+   "kind": "dev",
+   "url": "https://github.com/ThatXliner/claude-plugins",
+   "accent": "#d97757",
+   "ground": "#141413",
+   "what": "My Claude Code plugin marketplace",
+   "ads": [
+    {
+     "layout": "code",
+     "code": {
+      "lang": "bash",
+      "file": "claude",
+      "text": "/plugin marketplace add ThatXliner/claude-plugins\n/plugin install patchwork"
+     },
+     "headline": "Add once. Install by name.",
+     "cta": "Add the marketplace"
+    },
+    {
+     "layout": "code",
+     "code": {
+      "lang": "bash",
+      "file": "terminal",
+      "text": "claude plugin install xtras"
+     },
+     "headline": "The skills I actually use.",
+     "cta": "Get xtras"
+    },
+    {
+     "layout": "code",
+     "code": {
+      "lang": "bash",
+      "file": "claude",
+      "text": "/plugin marketplace add ThatXliner/claude-plugins"
+     },
+     "headline": "More Claude Code, one line.",
+     "cta": "Browse plugins"
+    }
+   ]
+  }
+ ]
+}
